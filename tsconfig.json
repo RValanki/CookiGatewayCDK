@@ -7,7 +7,10 @@
     "rootDir": ".",
     "strict": true,
     "esModuleInterop": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true
   },
-  "include": ["bin/**/*.ts", "lib/**/*.ts", "config/**/*.ts"]
+  "include": ["lib/**/*", "bin/**/*", "config/**/*"],
+  "exclude": ["node_modules", "cdk.out"]
 }

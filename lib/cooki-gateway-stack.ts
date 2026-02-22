@@ -2,6 +2,7 @@ import * as cdk from 'aws-cdk-lib';
 import { Construct } from 'constructs';
 import * as apigateway from 'aws-cdk-lib/aws-apigateway';
 import { addReceiptRoutes } from './routes/receipt.routes';
+import { addFoodAnalysisRoutes } from './routes/food-analysis.routes';
 
 export class CookiGatewayStack extends cdk.Stack {
   constructor(scope: Construct, id: string, props?: cdk.StackProps) {
@@ -23,5 +24,6 @@ export class CookiGatewayStack extends cdk.Stack {
 
     // Add routes
     addReceiptRoutes(api);
+    addFoodAnalysisRoutes(api);
   }
 }
